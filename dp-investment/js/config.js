@@ -29,6 +29,6 @@ window.SITE_CONFIG = {
                      message triggers an activation email to the address
                      below; click the link in it once and all later
                      enquiries arrive normally. */
-  formMode: "php",
+  formMode: "formsubmit",
   phpEndpoint: "contact.php"
 };
